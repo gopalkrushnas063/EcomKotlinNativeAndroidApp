@@ -2,4 +2,7 @@
     <string name="app_name">EcomApp</string>
     <string name="intro_title">Make \nYour Style \nCome \nTrue Here</string>
     <string name="go">GO</string>
+    <string name="what_are_you_looking_for">What are you looking for</string>
+    <string name="recomondation">Recomondation</string>
+    <string name="see_all">See all</string>
 </resources>
